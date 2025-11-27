@@ -15,6 +15,8 @@ Uses [MovieLens 100k](https://grouplens.org/datasets/movielens/) dataset:
 📸 Screenshot
 <img width="909" height="787" alt="image" src="https://github.com/user-attachments/assets/65f51848-1ba8-4752-9328-a83feda5d1ff" />
 
+## 🌐 Live Demo
+[Try it here](https://ajay-1435-movie-recommender.streamlit.app)
 
 🛠️ Tech Stack
 - Python
